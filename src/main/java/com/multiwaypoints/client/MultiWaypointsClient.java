@@ -25,9 +25,9 @@ public class MultiWaypointsClient implements ClientModInitializer {
 		KeyMapping.Category category = KeyMapping.Category.register(
 				Identifier.fromNamespaceAndPath(MultiWaypoints.MOD_ID, "main"));
 		openWheelKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
-				"key.multiwaypoints.open_wheel", InputConstants.Type.KEYSYM, InputConstants.KEY_V, category));
+				"key.multiwaypoints.open_wheel", InputConstants.Type.KEYBOARD, InputConstants.KEY_V, category));
 		openPartyKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
-				"key.multiwaypoints.open_party", InputConstants.Type.KEYSYM, InputConstants.KEY_P, category));
+				"key.multiwaypoints.open_party", InputConstants.Type.KEYBOARD, InputConstants.KEY_P, category));
 
 		HudElementRegistry.attachElementBefore(VanillaHudElements.CHAT,
 				Identifier.fromNamespaceAndPath(MultiWaypoints.MOD_ID, "markers"),
@@ -51,7 +51,7 @@ public class MultiWaypointsClient implements ClientModInitializer {
 				}
 				Vec3 target = findTarget(mc);
 				if (target == null) {
-					mc.player.displayClientMessage(Component.translatable("multiwaypoints.no_target"), true);
+					mc.player.sendOverlayMessage(Component.translatable("multiwaypoints.no_target"));
 					continue;
 				}
 				RelayClient.reloadIfConfigChanged();
