@@ -1,0 +1,22 @@
+{
+  "key.category.multiwaypoints.main": "MultiWaypoints+",
+  "key.multiwaypoints.open_wheel": "Открыть круг меток",
+
+  "multiwaypoints.type.enemy": "Противник",
+  "multiwaypoints.type.help": "Помощь",
+  "multiwaypoints.type.box": "Бокс",
+  "multiwaypoints.type.loot": "Лут",
+  "multiwaypoints.type.go": "Идти сюда",
+  "multiwaypoints.type.danger": "Опасно",
+  "multiwaypoints.type.base": "База",
+  "multiwaypoints.type.wait": "Ждать",
+
+  "multiwaypoints.wheel.title": "Круг меток",
+  "multiwaypoints.wheel.mode_all": "Кому: всем",
+  "multiwaypoints.wheel.mode_party": "Кому: пати",
+  "multiwaypoints.no_target": "Нет цели в прицеле",
+  "multiwaypoints.relay_offline": "Нет связи с relay-сервером",
+  "multiwaypoints.no_party_code": "Укажите \"party\" в config/multiwaypoints.json",
+  "multiwaypoints.relay.err.no_party": "Укажите \"party\" в config/multiwaypoints.json",
+  "multiwaypoints.relay.err.bad_auth": "Relay не принял токен (проверьте config/multiwaypoints.json)"
+}

@@ -1,0 +1,22 @@
+{
+  "key.category.multiwaypoints.main": "MultiWaypoints+",
+  "key.multiwaypoints.open_wheel": "Open ping wheel",
+
+  "multiwaypoints.type.enemy": "Enemy",
+  "multiwaypoints.type.help": "Help",
+  "multiwaypoints.type.box": "Box",
+  "multiwaypoints.type.loot": "Loot",
+  "multiwaypoints.type.go": "Go here",
+  "multiwaypoints.type.danger": "Danger",
+  "multiwaypoints.type.base": "Base",
+  "multiwaypoints.type.wait": "Wait",
+
+  "multiwaypoints.wheel.title": "Ping wheel",
+  "multiwaypoints.wheel.mode_all": "To: everyone",
+  "multiwaypoints.wheel.mode_party": "To: party",
+  "multiwaypoints.no_target": "No target in sight",
+  "multiwaypoints.relay_offline": "No connection to the relay server",
+  "multiwaypoints.no_party_code": "Set \"party\" in config/multiwaypoints.json",
+  "multiwaypoints.relay.err.no_party": "Set \"party\" in config/multiwaypoints.json",
+  "multiwaypoints.relay.err.bad_auth": "Relay rejected the token (check config/multiwaypoints.json)"
+}

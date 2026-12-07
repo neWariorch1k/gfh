@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "multiwaypoints",
+  "version": "${version}",
+  "name": "MultiWaypoints+",
+  "description": "Radial ping wheel: place enemy / help / box / loot markers via a relay server, visible to your channel or only to your party.",
+  "authors": ["Author"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.multiwaypoints.client.MultiWaypointsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
