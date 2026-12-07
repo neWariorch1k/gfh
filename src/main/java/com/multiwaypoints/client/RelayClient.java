@@ -204,7 +204,7 @@ public final class RelayClient {
 				}
 				mc.execute(() -> {
 					if (mc.player != null) {
-						mc.player.displayClientMessage(Component.translatable("multiwaypoints.relay.err." + code), true);
+						mc.player.sendOverlayMessage(Component.translatable("multiwaypoints.relay.err." + code));
 					}
 				});
 			}
